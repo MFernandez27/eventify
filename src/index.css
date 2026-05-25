@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  
+  --color-brand-bg: #FFFFFF;
+  --color-brand-beige: #E8F1FA;
+  --color-brand-nude: #92C1E9;
+  --color-brand-terracotta: #0E5994;
+  --color-brand-brown: #000000;
+  --color-brand-gold: #92C1E9;
+  --color-brand-gray: #4B5563;
+
+  --color-blue-50: #F3F8FC;
+  --color-blue-100: #E8F1FA;
+  --color-blue-200: #92C1E9;
+  --color-blue-300: #7CB0DF;
+  --color-blue-400: #65A0D5;
+  --color-blue-500: #4682B4;
+  --color-blue-600: #0E5994;
+  --color-blue-700: #0B4674;
+  --color-blue-800: #083355;
+  --color-blue-900: #05223A;
+
+  --color-sky-50: #F3F8FC;
+  --color-sky-100: #E8F1FA;
+  --color-sky-200: #92C1E9;
+  --color-sky-300: #7CB0DF;
+  --color-sky-400: #65A0D5;
+  --color-sky-500: #4682B4;
+  --color-sky-600: #0E5994;
+  --color-sky-700: #0B4674;
+  --color-sky-850: #083355;
+  --color-sky-900: #05223A;
+}
+
+/* Custom global smooth behaviors and clean styles */
+html {
+  scroll-behavior: smooth;
+  background-color: #FFFFFF;
+  color: #000000;
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+.font-serif-elegant {
+  font-family: var(--font-serif);
+}
+
+/* Custom scrollbar to match the high-end aesthetic */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #FFFFFF;
+}
+::-webkit-scrollbar-thumb {
+  background: #92C1E9;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #65A0D5;
+}
+
